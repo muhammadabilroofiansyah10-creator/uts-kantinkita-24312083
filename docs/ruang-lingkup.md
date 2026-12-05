@@ -20,3 +20,7 @@ Berikut beberapa fitur yang belum termasuk dalam pengembangan KantinKita pada ri
 ## 3. Batasan Proyek
 
 Pengembangan KantinKita pada rilis pertama lebih difokuskan pada proses pemesanan, transaksi, pengelolaan menu dan stok, serta pemantauan penjualan. Fitur di luar kebutuhan utama tersebut belum menjadi prioritas dan dapat dipertimbangkan untuk pengembangan berikutnya.
+
+## Alasan Pengecualian: Layanan Pengantaran Pesanan
+
+Fitur layanan pengantaran belum dimasukkan ke dalam pengembangan KantinKita karena sistem pada rilis pertama lebih difokuskan pada pemesanan dan pengambilan makanan secara langsung di stan kantin. Selain itu, layanan pengantaran membutuhkan pengaturan tambahan seperti petugas pengantar dan lokasi tujuan. Oleh karena itu, fitur ini dapat dipertimbangkan untuk pengembangan selanjutnya.
